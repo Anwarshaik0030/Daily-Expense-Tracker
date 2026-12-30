@@ -1,9 +1,5 @@
 <div align="center">
-
-
-
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="">Start building</a>
-
+  <img src="expense-tracker-dashboard.png"
+       alt="Daily Expense Tracker Dashboard"
+       width="100%"/>
 </div>
